@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./avatar.svg" width="260" alt="Murad Hosaain" />
+<img src="./avatar.svg" width="400" alt="Animated 0 and 1 portrait of Murad" />
 
 # Hi, I'm Murad Hosaain 👋
 
